@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/grunt-karma/)** | **[npm](https://www.npmjs.com/package/@stackline/grunt-karma)** | **[Issues](https://github.com/alexandroit/stackline-grunt-karma/issues)** | **[Repository](https://github.com/alexandroit/stackline-grunt-karma)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/grunt-karma@1.0.2` |
+| Package | `@stackline/grunt-karma@1.0.3` |
 | API target | `grunt-karma@4.0.2` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
