@@ -1,6 +1,6 @@
 {
   "name": "@stackline/grunt-karma",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "grunt plugin for karma test runner",
   "main": "tasks/grunt-karma.js",
   "repository": {
@@ -35,7 +35,7 @@
   "devDependencies": {
     "grunt": "1.6.3",
     "grunt-cli": "1.5.0",
-    "karma": "6.4.4",
+    "karma": "npm:@stackline/karma@2.0.0",
     "karma-chrome-launcher": "3.2.0",
     "karma-mocha": "2.0.1",
     "mocha": "12.0.2",
@@ -122,7 +122,9 @@
     "registry": "https://registry.npmjs.org"
   },
   "overrides": {
-    "glob@>=9 <14.0.3": "14.0.3",
-    "minimatch@>=7 <11.0.4": "11.0.4"
+    "karma": "$karma",
+    "glob@>=7.0.0 <8.0.0": "14.0.9",
+    "glob@>=9 <14.0.9": "14.0.9",
+    "minimatch@>=7 <11.0.18": "11.0.18"
   }
 }

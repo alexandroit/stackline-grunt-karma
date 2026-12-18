@@ -10,9 +10,18 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/grunt-karma/)** | **[npm](https://www.npmjs.com/package/@stackline/grunt-karma)** | **[Issues](https://github.com/alexandroit/stackline-grunt-karma/issues)** | **[Repository](https://github.com/alexandroit/stackline-grunt-karma)**
 
-**Current package version:** `1.0.3`
+**Current package version:** `1.0.4`
 
 ---
+
+## What's new in 1.0.4
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `glob` 14.0.9 (CVE-2026-137196), `minimatch` 11.0.18 (CVE-2026-140006, CVE-2026-140008).
+- Browser and plugin tests run on `@stackline/karma` 2.0.0 instead of upstream `karma` 6.4.4, whose `glob` 7 dependency has no fixed release (CVE-2026-144291).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 9).
 
 ## Why this package?
 
@@ -22,7 +31,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/grunt-karma@1.0.3` |
+| Package | `@stackline/grunt-karma@1.0.4` |
 | API target | `grunt-karma@4.0.2` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
